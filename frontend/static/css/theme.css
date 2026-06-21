@@ -1,0 +1,65 @@
+/* ═══════════════════════════════════════════════════════
+   theme.css — StudyMind AI  |  Dark + Light Mode Vars
+   ═══════════════════════════════════════════════════════ */
+
+/* ── DARK MODE (default) ── */
+:root,
+[data-theme="dark"] {
+  --bg:                  #080b12;
+  --s1:                  #0c1018;
+  --s2:                  #111722;
+  --s3:                  #19202e;
+  --border:              rgba(255,255,255,0.06);
+  --border2:             rgba(255,255,255,0.11);
+  --blue:                #4d8dff;
+  --violet:              #9b6dff;
+  --green:               #2ed89a;
+  --orange:              #ff8c42;
+  --text:                #e2e8f4;
+  --muted:               #8494b0;
+  --dim:                 #3d4f6e;
+  --shadow:              rgba(0,0,0,0.5);
+  --card-bg:             rgba(17,23,34,0.9);
+  --backdrop:            rgba(8,11,18,0.85);
+  --theme-toggle-bg:     rgba(255,255,255,0.05);
+  --theme-toggle-border: rgba(255,255,255,0.10);
+}
+
+/* ── LIGHT MODE ── */
+[data-theme="light"] {
+  --bg:                  #eef2ff;
+  --s1:                  #ffffff;
+  --s2:                  #f5f7ff;
+  --s3:                  #e8eeff;
+  --border:              rgba(77,141,255,0.12);
+  --border2:             rgba(77,141,255,0.22);
+  --blue:                #3a7aff;
+  --violet:              #7c4dff;
+  --green:               #00b87a;
+  --orange:              #e06800;
+  --text:                #0d1830;
+  --muted:               #4a5980;
+  --dim:                 #8898bb;
+  --shadow:              rgba(77,141,255,0.12);
+  --card-bg:             rgba(255,255,255,0.95);
+  --backdrop:            rgba(238,242,255,0.90);
+  --theme-toggle-bg:     rgba(77,141,255,0.07);
+  --theme-toggle-border: rgba(77,141,255,0.20);
+}
+
+/* ── Smooth transitions when switching themes ── */
+body,
+#sidebar, #chat, #rPanel,
+.mbubble, .sug-card, .ctx-doc, .login-card,
+.logout-popup, .hist-item, .qopt, .chip,
+#inputBox, #inputArea, #chatHeader,
+.mpill, .itool, .theme-btn, #toast,
+.field-input, .login-tabs, .social-btn,
+.quiz-block, .summ-block, .insight,
+.new-btn, .add-doc, #uploadBtn {
+  transition:
+    background-color 0.28s ease,
+    border-color     0.28s ease,
+    color            0.28s ease,
+    box-shadow       0.28s ease;
+}
